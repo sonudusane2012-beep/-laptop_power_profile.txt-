@@ -1,0 +1,36 @@
+UPS SIZING REPORT
+Dr. Patel's Reception
+
+Device Details
+1. Laptop Charger
+   Brand: Huntkey
+   Model: HKA09019047-6U
+   Output Voltage: 19.0 V
+   Output Current: 4.74 A
+   Output Wattage: 19.0 x 4.74 = 90.06 W
+
+2. Monitor
+   Not used / Not applicable: 0 W
+
+3. Wi-Fi Router
+   Not used / Not available: 0 W
+
+UPS Capacity Calculation
+Total Watts = Laptop Charger + Monitor + Wi-Fi Router
+            = 90.06 + 0 + 0
+            = 90.06 W
+
+Base VA = Total Watts / 0.6
+        = 90.06 / 0.6
+        = 150.10 VA
+
+VA with 25% Headroom = Base VA x 1.25
+                     = 150.10 x 1.25
+                     = 187.63 VA
+
+Recommended UPS Size
+Available options: 600, 850, 1000, 1500 VA
+Selected UPS: 600 VA
+
+Note:
+This estimate is based on the laptop charger's maximum rated output and assumes no separate monitor or Wi-Fi router is connected. Actual laptop power use may be lower or vary by workload. Confirm the UPS's watt rating and compatibility before purchase.

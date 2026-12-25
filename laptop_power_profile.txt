@@ -1,0 +1,54 @@
+LAPTOP POWER PROFILE REPORT
+========================================
+
+1. SYSTEM INFORMATION
+----------------------------------------
+Laptop Model       : Acer Aspire Lite AL15-52H
+Computer Name      : DESKTOP-810UT35
+Platform Role      : Mobile
+Connected Standby  : Supported
+Operating System   : Windows 11 (Build 26100.1)
+Report Date/Time   : 25 December 2026, 19:36:09
+
+2. BATTERY INFORMATION
+----------------------------------------
+Battery Name       : WB Lion Battery
+Manufacturer       : WB SR 1
+Chemistry          : Lithium-ion (Li-ion)
+Design Capacity    : 55,209 mWh
+Full Charge Capacity: 55,209 mWh
+Cycle Count        : Not available
+
+3. BATTERY HEALTH CALCULATION
+----------------------------------------
+Battery Health (%) = (Full Charge Capacity / Design Capacity) x 100
+
+                    = (55,209 / 55,209) x 100
+                    = 100%
+
+Battery Health     : 100%
+Estimated Wear     : 0%
+Capacity Difference: 0 mWh
+Assessment         : Excellent, based on the reported capacities.
+
+Note: This is an estimate based on the Windows battery report values.
+Actual runtime and battery condition can vary with usage, age,
+temperature, and calibration. The cycle count was not provided
+by the battery report.
+
+4. CHARGER INFORMATION
+----------------------------------------
+Brand              : Huntkey
+Output Voltage     : 19.0 V
+Output Current     : 4.74 A
+Output Power       : 90.06 W (approximately 90 W)
+Input              : 100-240 V AC, 50/60 Hz, 1.5 A
+
+5. SUMMARY
+----------------------------------------
+The Windows battery report shows a design capacity of 55,209 mWh
+and a full charge capacity of 55,209 mWh. This gives an estimated
+battery health of 100% and estimated battery wear of 0%.
+
+========================================
+END OF REPORT
